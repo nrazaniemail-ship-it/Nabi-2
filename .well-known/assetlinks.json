@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nrazaniemail_ship_it.twa",
+        "sha256_cert_fingerprints": ["D1:24:43:E1:68:B7:99:EF:2B:F8:34:63:C6:F2:E6:7E:20:74:9C:42:C2:72:F2:95:B6:E3:61:91:0F:EE:CB:3D"]
+      }
+    }]
+
